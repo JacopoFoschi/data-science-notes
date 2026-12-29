@@ -1,0 +1,25 @@
+% Single source of truth for all references.
+% Cite in notes with [(at)key] or [(at)key1; (at)key2]  (written with the at-sign; pybtex treats it as an entry start even in comments).
+% Section on the Bibliography page is derived from the entry type
+% (book → Books, article/inproceedings → Papers, misc/online → Articles & blogs);
+% override it with a `group = {...}` field (e.g. group = {Courses}).
+
+@misc{stanford_cme295_2025,
+  author       = {{Stanford University}},
+  title        = {CME 295: Transformers \& Large Language Models},
+  year         = {2025},
+  howpublished = {Lecture series, Autumn 2025},
+  url          = {https://www.youtube.com/watch?v=8fNP4N46RRo&list=PLoROMvodv4rOCXd21gf0CF4xr35yINeOy&index=8},
+  group        = {Courses}
+}
+
+@article{granger1974,
+  author  = {Granger, Clive W. J. and Newbold, Paul},
+  title   = {Spurious regressions in econometrics},
+  journal = {Journal of Econometrics},
+  year    = {1974},
+  volume  = {2},
+  number  = {2},
+  pages   = {111--120},
+  doi     = {10.1016/0304-4076(74)90034-7}
+}
